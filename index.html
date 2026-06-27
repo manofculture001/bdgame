@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Ultimate Protocol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="countdown-screen">3</div>
+
+        <div class="ui-overlay">
+            <div id="live-header">
+                <div id="score-display">0</div>
+                <div id="live-roast-ticker">Target Score: 10</div>
+            </div>
+
+            <div id="speech-bubble">...</div>
+
+            <div></div>
+        </div>
+
+        <div id="menu-modal" class="modal-screen hidden interactive">
+            <h2 class="modal-title" id="menu-title">Calibration Complete</h2>
+            <p class="modal-desc" id="menu-desc">Jetpack safety overrides have been successfully sabotaged.</p>
+            <button class="btn-action" id="menu-btn">Start Game</button>
+        </div>
+    </div>
+
+    <div id="letter-screen" class="hidden">
+        <h1 class="letter-title">To [Name],</h1>
+        <p class="letter-p">Despite your clear navigation flaws and your absolute talent for running away from responsibilities, I wanted to build something entirely custom to celebrate your day.</p>
+        <p class="letter-p">You bring a beautifully chaotic energy to everything you touch, keeping everyone around you completely on their toes. Never lose your unique spark, your terrible timing parameters, or your ability to laugh at yourself.</p>
+        <p class="letter-p">Thank you for being exactly who you are. Have an amazing, wonderful birthday!</p>
+        <div class="letter-signature">— [Your Name]</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
